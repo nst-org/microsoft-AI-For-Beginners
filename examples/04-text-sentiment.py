@@ -51,7 +51,7 @@ class SimpleSentimentAnalyzer:
         text = text.lower()
         
         # Remove punctuation and special characters
-        text = re.sub(r'[^a-z\s]', '', text)
+        text = re.sub(r'[^a-z\s]', ' ', text)
         
         # Split into words
         words = text.split()
