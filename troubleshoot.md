@@ -179,7 +179,7 @@ This guide helps you resolve common issues encountered while using or contributi
 2. **Check memory usage.**  
    Close unused applications.
 3. **Run notebooks on cloud platforms.**  
-   Use [Google Colab](https://colab.research.google.com/) or [Azure Notebooks](https://notebooks.azure.com/).
+   Use [Google Colab](https://colab.research.google.com/), [GitHub Codespaces](https://github.com/features/codespaces), or [Azure Machine Learning](https://azure.microsoft.com/en-us/products/machine-learning).
 
 ---
 
@@ -199,7 +199,7 @@ This guide helps you resolve common issues encountered while using or contributi
 
 **Solutions:**
 1. **Use a cloud platform.**
-   - Upload notebook to Colab or Azure Notebooks.
+   - Run the notebook in Google Colab, GitHub Codespaces, or Azure Machine Learning.
 2. **Reduce dataset size.**
    - Use sample data for practice.
 3. **Close unnecessary programs.**
