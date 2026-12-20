@@ -58,7 +58,7 @@ Lesson 3B Introduction to Neural Networks - Perceptron: Pre-Quiz
 * A simple neuron is also called a 'threshold logic unit'
 + true
 - false
-* A perceptron is a ___ type of model
+* A basic perceptron can separate inputs into two classes. This is called ___.
 - multi-class classification
 - clustering
 + binary classification
