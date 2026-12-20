@@ -214,18 +214,30 @@ See `etc/CONTRIBUTING.md` for current needs:
 
 ### Required Dependencies
 
-```bash
-# Core Python packages (from requirements.txt)
-tensorflow==2.17.0
-torch (via conda)
-torchvision (via conda)
-keras==3.5.0
-opencv (via conda)
-scikit-learn
-numpy==1.26
-pandas==2.2.2
-matplotlib==3.9
+Core packages are split between `environment.yml` (conda) and `requirements.txt` (pip, installed automatically by `environment.yml`):
+
+```yaml
+# From environment.yml (conda)
 jupyter
+matplotlib=3.9
+numpy=1.26
+conda-forge::opencv
+pytorch::pytorch
+pytorch::torchvision
+scikit-learn
+```
+
+```text
+# From requirements.txt (pip)
+tensorflow==2.17.0
+keras==3.15.0
+pandas==2.2.2
+```
+
+To verify your activated `ai4beg` environment has the core libraries installed:
+
+```bash
+python -c "import numpy, pandas, matplotlib, sklearn, torch, tensorflow, keras; print('Environment ready')"
 ```
 
 ### Environment Variables
